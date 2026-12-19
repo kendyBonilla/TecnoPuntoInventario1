@@ -36,9 +36,7 @@ Por cada producto (mínimo 3), el usuario ingresa por teclado:
 ## Estructura del repositorio
 * `Producto.cs`: definición de la clase `Producto`, campos privados, propiedades con validación, constructor y método `MostrarInfo()`.
 * `Program.cs`: método `Main`, lectura de datos por teclado para 3 productos sin arreglos ni colecciones, manejo de errores y visualización del resumen.
-* `README.md`: documentación del proyecto y capturas de ejecución.
-
-<img width="1920" height="1080" alt="Screenshot 2026-12-17 173502" src="https://github.com/user-attachments/assets/61333849-691c-4515-a4cd-a29bf0d32c84" />
+* `README.md`: documentación del proyecto y capturas de ejecución
 
 
 
