@@ -38,6 +38,9 @@ Por cada producto (mínimo 3), el usuario ingresa por teclado:
 * `Program.cs`: método `Main`, lectura de datos por teclado para 3 productos sin arreglos ni colecciones, manejo de errores y visualización del resumen.
 * `README.md`: documentación del proyecto y capturas de ejecución
 
+<img width="1920" height="1080" alt="Screenshot 2026-12-19 182833" src="https://github.com/user-attachments/assets/049f7e65-6348-401b-9d51-04826c693261" />
+
+<img width="1920" height="1080" alt="Screenshot 2026-12-19 182956" src="https://github.com/user-attachments/assets/9089d368-138b-46e0-9d70-effea6871bd2" />
 
 
 
